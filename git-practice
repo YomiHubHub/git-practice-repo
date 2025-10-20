@@ -7,6 +7,6 @@ echo "===== Git Practice Script ====="
 echo "Today's date: $(date)"
 echo "Random quote of the day:"
 
-quotes=("Keep going." "You can do this!" "Every expert was once a beginner." "Practice makes perfect." "Code, Comit, Repeat.")
+quotes=("Keep going." "You can do this!" "Every expert was once a beginner." "Practice makes perfect." "Code, Comit, Repeat." "Only God can make me whole")
 index=$((RANDOM % ${#quotes[@]}))
 echo "${quotes[$index]}"
